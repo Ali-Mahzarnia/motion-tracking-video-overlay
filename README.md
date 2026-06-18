@@ -7,6 +7,13 @@ laryngoscope, the operators hands, and a manikin onto the camera views frame by
 frame, and includes a full statistical toolkit for validating the tracking
 data.
 
+![Axis dropout analysis](screenshots/axis_dropout_analysis.png)
+
+The blade is a rigid body so the two sensors on it should stay a fixed 3.8
+inches apart. The top panel shows the measured distance over time (raw and
+Kalman filtered) against the true value, and the lower three panels drop one
+axis at a time. The variation is dominated by one axis, which is how the
+distortion was localized.
 ## The overlay system
 
 - Camera calibration. A ruler based calibration method that recovers focal
